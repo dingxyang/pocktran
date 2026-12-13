@@ -1,0 +1,30 @@
+.build/
+*.app/
+__pycache__/
+.DS_Store
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.keystore
+*.mobileprovision
+
+# Local data and diagnostics
+*.log
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+
+# Editors and development tools
+.vscode/
+.idea/
+xcuserdata/
+DerivedData/
+.venv/
+*.py[cod]
